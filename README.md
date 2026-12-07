@@ -4,7 +4,7 @@ A small full-stack document editor inspired by Google Docs. You can create, form
 documents, import `.txt` / `.md` / `.docx` files as new editable documents, and share documents with
 teammates as **editors** or **viewers**. Everything is stored in SQLite.
 
-**Live demo:** _<your Render URL>_ (see [Deploying](#deploying))
+**Live demo:** https://ajaia-docs-xr22.onrender.com (see [Deploying](#deploying))
 
 ## Demo accounts
 

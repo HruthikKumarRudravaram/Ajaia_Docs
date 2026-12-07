@@ -2,9 +2,9 @@
 
 ## Links
 
-- **Live app:** _<paste Render URL>_
+- **Live app:** https://ajaia-docs-xr22.onrender.com
 - **Walkthrough video:** _<paste YouTube/Loom URL>_ (also in `VIDEO_URL.txt`)
-- **Source:** this folder (Google Drive) · _<optional GitHub URL>_
+- **Source:** this folder (Google Drive) · https://github.com/HruthikKumarRudravaram/Ajaia_Docs
 
 ## Test accounts (password for all: `ajaia-demo`)
 

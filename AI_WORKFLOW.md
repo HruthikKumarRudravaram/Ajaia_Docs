@@ -42,8 +42,11 @@ behavior, not by reading the code:
    I rejected it for optimistic locking plus polling, because it would have consumed the timebox and
    added infrastructure the free deploy can't hold reliably. See ARCHITECTURE.md.
 
-<!-- TODO (Sri): add 2–3 of your own review decisions here before submitting, e.g. anything you
-     changed in the UI copy, scope or code after reviewing it yourself. Delete this comment. -->
+## My own review on the live deployment
+
+- **Tested with two real browsers** (Alice in a normal window, Carol in incognito) on the Render deployment: a shared editor typing, the owner seeing the change within about 5 s, and downgrading Carol from editor to viewer, which removed her toolbar without a page refresh.
+- **Found a UI bug during that review:** the green "saved" checkmark was showing next to "View only" for viewers. Fixed so the status reads cleanly for read-only users.
+- **Deployment tradeoff:** chose the Render free tier (no card, reviewers can test immediately) and accepted that its storage resets after idle, instead of adding a paid database. This is documented in the README so reviewers are not surprised.
 
 ## How correctness and quality were verified
 
