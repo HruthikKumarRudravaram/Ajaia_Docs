@@ -223,7 +223,7 @@ export default function Editor() {
             <input ref={titleInput} className="title-input" value={title} disabled={readOnly} aria-label="Document title"
               onChange={(e) => setTitle(e.target.value)} onBlur={commitTitle}
               onKeyDown={(e) => { if (e.key === 'Enter') e.currentTarget.blur(); if (e.key === 'Escape') { setTitle(doc.title); e.currentTarget.blur(); } }} />
-            <span className={`save-status ${status}`} aria-live="polite">
+            <span className={`save-status ${readOnly ? "readonly" : status}`} aria-live="polite">
               {readOnly ? 'View only' : STATUS_TEXT[status]}
               {status === 'error' && <button className="linkish" onClick={save}>Retry</button>}
             </span>
