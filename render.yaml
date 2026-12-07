@@ -1,0 +1,14 @@
+# One-click deploy on Render's free tier: New → Blueprint → select this repo.
+services:
+  - type: web
+    name: ajaia-docs
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DB_PATH
+        value: /tmp/ajaia.db
